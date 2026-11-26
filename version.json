@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apkUrl": "https://github.com/rsabau12-arch/stoccheck-agent-updates/releases/download/v1.4/StocCheck-Agent.apk",
+  "versionCode": 6,
+  "versionName": "1.5-agent-ota",
+  "apkUrl": "https://github.com/rsabau12-arch/stoccheck-agent-updates/releases/download/v1.5/StocCheck-Agent.apk",
   "force": false,
-  "notes": "Versiunea V5 este disponibila. Logo StocCheck clasic, afisare V5 si cautare EPINVEST imbunatatita."
+  "notes": "V6 - Actualizare server FTP si configurare automata a conexiunii."
 }
